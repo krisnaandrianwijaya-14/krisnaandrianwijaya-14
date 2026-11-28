@@ -1,23 +1,53 @@
-# Hi there 👋, I'm Krisna Andrian Wijaya!
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Krisna Andrian Wijaya</h1>
 
-I'm a Software Engineering (TRPL) student at Politeknik Negeri Banyuwangi.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<p align="left">
-  <a href="https://instagram.com/justkrreess___" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/instagram/white"><img alt="Instagram" src="https://cdn.simpleicons.org/instagram/black" width="14" height="14" /></picture></a>
-  &nbsp;&nbsp;
-  <a href="https://facebook.com/username-anda" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/facebook/white"><img alt="Facebook" src="https://cdn.simpleicons.org/facebook/black" width="14" height="14" /></picture></a>
-  &nbsp;&nbsp;
-  <a href="https://threads.net/@username-anda" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/threads/white"><img alt="Threads" src="https://cdn.simpleicons.org/threads/black" width="14" height="14" /></picture></a>
+## 📌 About Me
+- 💡 <em><em>✏️ Lek di cubit keroso loro, ojo nyubit marang liyan.</em></em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=krisnaandrianwijaya-14"><img src="https://www.gitskins.com/api/section/stats?username=krisnaandrianwijaya-14&theme=github-dark&mode=dark" alt="krisnaandrianwijaya-14's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=krisnaandrianwijaya-14&theme=nightowl&hide_border=true&cache_seconds=86400" alt="krisnaandrianwijaya-14's GitHub Streak"  />
 </p>
 
-### 🚀 About Me
-- 🔭 Currently focusing on studying and deepening my knowledge in **Software Engineering**.
-- 🌱 Exploring modern development tools for building web and mobile applications.
-- 🤝 Actively involved in the Business & Informatics Student Association (HMJBI).
-- 💬 Let's talk about: software development, new technologies, or campus organizational life.
-- ⚡ Fun fact: Even though I've tried various tech stacks and tools, to be honest, I'm still figuring out exactly what specialization I want to focus on for my future career! 😅
-
-### 💻 Tools & Technologies
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,js,tailwind,figma,php,laravel,dart,flutter,mysql,docker,git" height="24" alt="My Tools" />
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=krisnaandrianwijaya-14&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=krisnaandrianwijaya-14&theme=github-dark&mode=dark" alt="𝐦𝐢𝐞𝐣𝐞𝐛𝐞𝐰𝟏𝟒's GitHub Trophies" />
 </p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=krisnaandrianwijaya-14&theme=github-dark&mode=dark" alt="krisnaandrianwijaya-14's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20%F0%9D%90%A6%F0%9D%90%A2%F0%9D%90%9E%F0%9D%90%A3%F0%9D%90%9E%F0%9D%90%9B%F0%9D%90%9E%F0%9D%90%B0%F0%9D%9F%8F%F0%9D%9F%92" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>𝐦𝐢𝐞𝐣𝐞𝐛𝐞𝐰𝟏𝟒</sub></p>
+
+<p align="center"><sub>𝐦𝐢𝐞𝐣𝐞𝐛𝐞𝐰𝟏𝟒 · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=krisnaandrianwijaya-14">GitSkins</a></sub></p>
